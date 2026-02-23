@@ -1,0 +1,17 @@
+<svg width="400" height="120" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Badge Background -->
+  <rect x="10" y="15" width="160" height="90" rx="12" fill="#EA1D2C"/>
+  <rect x="15" y="20" width="150" height="80" rx="10" fill="#FFFFFF" stroke="#EA1D2C" stroke-width="2"/>
+  
+  <!-- PEDIDO -->
+  <rect x="22" y="28" width="136" height="35" rx="6" fill="#EA1D2C"/>
+  <text x="90" y="52" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">PEDIDO</text>
+  
+  <!-- PRO -->
+  <rect x="35" y="68" width="110" height="28" rx="6" fill="#333333"/>
+  <text x="90" y="88" font-family="Arial, sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="middle">PRO</text>
+  
+  <!-- Tagline -->
+  <text x="200" y="60" font-family="Arial, sans-serif" font-size="20" font-weight="600" fill="#333333">Gestão Inteligente</text>
+  <text x="200" y="85" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#666666">de Pedidos Online</text>
+</svg>

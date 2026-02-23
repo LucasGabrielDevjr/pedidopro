@@ -1,0 +1,115 @@
+/* ==========================================
+   PEDIDO PRO - CORREÇÃO DE NAVBAR
+   ========================================== */
+
+/* Correção do Navbar Fixed */
+.navbar.fixed-top,
+.navbar-fixed-top,
+nav.fixed-top {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1030;
+    background-color: #ffffff !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Adicionar padding-top ao body quando há navbar fixed */
+body {
+    padding-top: 0 !important;
+}
+
+/* Adicionar espaço no header quando há navbar */
+body.has-navbar {
+    padding-top: 70px !important;
+}
+
+/* Seção que vem logo após o navbar */
+.pt-5:first-of-type,
+section:first-of-type,
+div.bg-light:first-of-type {
+    padding-top: 120px !important; /* Espaço para o navbar não cobrir */
+}
+
+/* Ajuste específico para a landing page */
+.navbar ~ .bg-light,
+.navbar ~ div[id="inicio"] {
+    padding-top: 120px !important;
+}
+
+/* Container do conteúdo principal */
+.container {
+    padding-top: 20px;
+}
+
+/* Logo dentro do navbar */
+.navbar-brand img {
+    max-height: 50px;
+    width: auto;
+}
+
+/* Navbar responsivo */
+@media (max-width: 768px) {
+    body.has-navbar {
+        padding-top: 60px !important;
+    }
+    
+    .pt-5:first-of-type,
+    section:first-of-type,
+    div.bg-light:first-of-type {
+        padding-top: 100px !important;
+    }
+    
+    .navbar-brand img {
+        max-height: 40px;
+    }
+}
+
+/* Botão do navbar */
+.navbar .btn-primary {
+    background-color: #EA1D2C !important;
+    border-color: #EA1D2C !important;
+    color: white !important;
+}
+
+.navbar .btn-primary:hover {
+    background-color: #C41E3A !important;
+    border-color: #C41E3A !important;
+}
+
+/* Links do navbar */
+.navbar .nav-link {
+    color: #333333 !important;
+    font-weight: 500;
+    padding: 8px 16px !important;
+    transition: color 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #EA1D2C !important;
+}
+
+/* Garantir que o navbar não quebre o layout */
+.navbar-collapse {
+    background-color: white;
+}
+
+@media (max-width: 992px) {
+    .navbar-collapse {
+        padding: 15px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+}
+
+/* Smooth scroll para compensar navbar fixed */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; /* Altura do navbar */
+}
+
+/* Ajuste para seções com ID (para scroll suave) */
+section[id],
+div[id] {
+    scroll-margin-top: 80px;
+}

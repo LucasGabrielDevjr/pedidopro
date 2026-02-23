@@ -1,0 +1,141 @@
+/* ==========================================
+   PEDIDO PRO - PALETA DE CORES
+   Vermelho Vibrante - Profissional
+   ========================================== */
+
+:root {
+    /* Cores Principais */
+    --cor-primaria: #EA1D2C;           /* Vermelho principal */
+    --cor-primaria-hover: #D11A26;     /* Vermelho hover (mais escuro) */
+    --cor-primaria-claro: #FF4D4D;     /* Vermelho claro */
+    --cor-secundaria: #00CC66;         /* Verde para ações positivas */
+    --cor-secundaria-hover: #00B359;   /* Verde hover */
+    
+    /* Cores de Fundo */
+    --cor-fundo: #F5F5F5;              /* Cinza claro */
+    --cor-fundo-branco: #FFFFFF;       /* Branco puro */
+    --cor-fundo-escuro: #1A1A1A;       /* Preto suave */
+    
+    /* Cores de Texto */
+    --cor-texto-principal: #333333;     /* Cinza escuro */
+    --cor-texto-secundario: #666666;    /* Cinza médio */
+    --cor-texto-claro: #999999;         /* Cinza claro */
+    --cor-texto-branco: #FFFFFF;        /* Branco */
+    
+    /* Cores de Status */
+    --cor-sucesso: #00CC66;            /* Verde sucesso */
+    --cor-erro: #EA1D2C;               /* Vermelho erro */
+    --cor-aviso: #FFA500;              /* Laranja aviso */
+    --cor-info: #2196F3;               /* Azul info */
+    
+    /* Cores de Borda */
+    --cor-borda: #DDDDDD;              /* Borda padrão */
+    --cor-borda-escura: #CCCCCC;       /* Borda escura */
+    
+    /* Sombras */
+    --sombra-leve: 0 2px 4px rgba(0,0,0,0.1);
+    --sombra-media: 0 4px 8px rgba(0,0,0,0.15);
+    --sombra-forte: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* ==========================================
+   APLICAÇÃO DAS CORES
+   ========================================== */
+
+/* Botões Primários */
+.btn-primary,
+.btn-success,
+button.primary {
+    background-color: var(--cor-primaria) !important;
+    border-color: var(--cor-primaria) !important;
+    color: var(--cor-texto-branco) !important;
+}
+
+.btn-primary:hover,
+.btn-success:hover,
+button.primary:hover {
+    background-color: var(--cor-primaria-hover) !important;
+    border-color: var(--cor-primaria-hover) !important;
+}
+
+/* Botões Secundários */
+.btn-secondary,
+button.secondary {
+    background-color: var(--cor-secundaria) !important;
+    border-color: var(--cor-secundaria) !important;
+    color: var(--cor-texto-branco) !important;
+}
+
+.btn-secondary:hover,
+button.secondary:hover {
+    background-color: var(--cor-secundaria-hover) !important;
+    border-color: var(--cor-secundaria-hover) !important;
+}
+
+/* Links */
+a {
+    color: var(--cor-primaria);
+}
+
+a:hover {
+    color: var(--cor-primaria-hover);
+}
+
+/* Headers e Navegação */
+.navbar,
+.header,
+.menu-principal {
+    background-color: var(--cor-primaria) !important;
+    color: var(--cor-texto-branco) !important;
+}
+
+/* Cards e Painéis */
+.card,
+.painel,
+.box {
+    background-color: var(--cor-fundo-branco);
+    border: 1px solid var(--cor-borda);
+    box-shadow: var(--sombra-leve);
+}
+
+/* Badges e Tags */
+.badge-success,
+.tag-success {
+    background-color: var(--cor-secundaria) !important;
+    color: var(--cor-texto-branco) !important;
+}
+
+.badge-danger,
+.tag-danger {
+    background-color: var(--cor-primaria) !important;
+    color: var(--cor-texto-branco) !important;
+}
+
+/* Inputs e Forms */
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--cor-primaria) !important;
+    box-shadow: 0 0 0 0.2rem rgba(234, 29, 44, 0.25) !important;
+}
+
+/* Tabelas */
+table thead {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-branco);
+}
+
+table tbody tr:hover {
+    background-color: rgba(234, 29, 44, 0.05);
+}
+
+/* ==========================================
+   CLASSES UTILITÁRIAS
+   ========================================== */
+
+.bg-primary { background-color: var(--cor-primaria) !important; }
+.bg-secondary { background-color: var(--cor-secundaria) !important; }
+.text-primary { color: var(--cor-primaria) !important; }
+.text-secondary { color: var(--cor-secundaria) !important; }
+.border-primary { border-color: var(--cor-primaria) !important; }
+.border-secondary { border-color: var(--cor-secundaria) !important; }

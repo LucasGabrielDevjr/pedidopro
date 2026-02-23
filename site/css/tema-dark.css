@@ -1,0 +1,151 @@
+/* ====================================
+   CUSTOMIZAÇÃO DARK - NAVBAR E FOOTER
+   ==================================== */
+
+/* NAVBAR PRETA COM TEXTO BRANCO */
+.slim-navbar {
+    background-color: #000000 !important;
+    background-image: none !important;
+    border-bottom: 3px solid #dc143c;
+}
+
+.slim-navbar h2 span,
+.slim-navbar h6 span {
+    color: #ffffff !important;
+    text-shadow: none !important;
+}
+
+/* Links da navbar brancos */
+.slim-navbar a {
+    color: #ffffff !important;
+}
+
+.slim-navbar a:hover {
+    color: #dc143c !important;
+}
+
+/* Ícones brancos */
+.slim-navbar .fa {
+    color: #ffffff !important;
+}
+
+.slim-navbar .fa:hover {
+    color: #dc143c !important;
+}
+
+/* Botão ABERTO/FECHADO - Manter estilo original */
+.slim-navbar .btn-success {
+    background-color: #28a745 !important;
+    color: #ffffff !important;
+}
+
+.slim-navbar .btn-danger {
+    background-color: #dc143c !important;
+    color: #ffffff !important;
+}
+
+/* FOOTER PRETO COM TEXTO BRANCO */
+footer,
+.rodape,
+.footer,
+.slim-footer {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+    border-top: 3px solid #dc143c;
+}
+
+footer p,
+footer span,
+footer a,
+.rodape p,
+.rodape span,
+.rodape a {
+    color: #ffffff !important;
+}
+
+footer a:hover,
+.rodape a:hover {
+    color: #dc143c !important;
+    text-decoration: none;
+}
+
+/* Copyright */
+.copyright,
+.footer-copyright {
+    background-color: #000000 !important;
+    color: #ffffff !important;
+}
+
+/* Ícones do footer brancos */
+footer .fa,
+.rodape .fa {
+    color: #ffffff !important;
+}
+
+footer .fa:hover,
+.rodape .fa:hover {
+    color: #dc143c !important;
+}
+
+/* Se houver menu no footer */
+footer ul li a,
+.rodape ul li a {
+    color: #ffffff !important;
+}
+
+footer ul li a:hover,
+.rodape ul li a:hover {
+    color: #dc143c !important;
+}
+
+/* Ajuste para contraste em textos pequenos */
+footer small,
+.rodape small {
+    color: #cccccc !important;
+}
+
+/* Bordas e separadores */
+footer hr,
+.rodape hr {
+    border-color: #333333 !important;
+}
+
+/* Logo no footer (se houver) */
+footer img,
+.rodape img {
+    border-color: #ffffff !important;
+}
+
+/* Redes sociais no footer */
+.social-icons a {
+    color: #ffffff !important;
+    background-color: #1a1a1a !important;
+}
+
+.social-icons a:hover {
+    color: #000000 !important;
+    background-color: #dc143c !important;
+}
+
+/* ====================================
+   AJUSTES ADICIONAIS
+   ==================================== */
+
+/* Garantir que badges e tags fiquem visíveis */
+.badge,
+.tag {
+    background-color: #dc143c !important;
+    color: #ffffff !important;
+}
+
+/* Scroll to top button */
+a[href="#top"] {
+    color: #ffffff !important;
+    background-color: #dc143c !important;
+    padding: 10px 15px;
+    border-radius: 50%;
+}
+
+a[href="#top"]:hover {
+    background-color: #a00000 !important;
+}

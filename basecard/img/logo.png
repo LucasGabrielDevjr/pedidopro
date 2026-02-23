@@ -1,0 +1,19 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Badge -->
+  <rect x="10" y="30" width="180" height="140" rx="15" fill="#EA1D2C"/>
+  <rect x="15" y="35" width="170" height="130" rx="12" fill="#FFFFFF" stroke="#EA1D2C" stroke-width="3"/>
+  
+  <!-- Top Section - PEDIDO -->
+  <rect x="25" y="50" width="150" height="50" rx="8" fill="#EA1D2C"/>
+  <text x="100" y="82" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle">PEDIDO</text>
+  
+  <!-- Bottom Section - PRO -->
+  <rect x="40" y="110" width="120" height="45" rx="8" fill="#333333"/>
+  <text x="100" y="140" font-family="Arial, sans-serif" font-size="32" font-weight="900" fill="#FFFFFF" text-anchor="middle">PRO</text>
+  
+  <!-- Decorative Elements -->
+  <circle cx="30" cy="55" r="3" fill="#FF4D4D"/>
+  <circle cx="170" cy="55" r="3" fill="#FF4D4D"/>
+  <circle cx="30" cy="155" r="3" fill="#00CC66"/>
+  <circle cx="170" cy="155" r="3" fill="#00CC66"/>
+</svg>

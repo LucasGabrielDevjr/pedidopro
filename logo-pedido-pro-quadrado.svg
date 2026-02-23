@@ -1,0 +1,16 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="200" rx="20" fill="#FFFFFF"/>
+  
+  <!-- Badge Container -->
+  <rect x="20" y="35" width="160" height="130" rx="15" fill="#EA1D2C"/>
+  <rect x="25" y="40" width="150" height="120" rx="12" fill="#FFFFFF" stroke="#EA1D2C" stroke-width="3"/>
+  
+  <!-- Top Section - PEDIDO -->
+  <rect x="35" y="52" width="130" height="48" rx="8" fill="#EA1D2C"/>
+  <text x="100" y="83" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">PEDIDO</text>
+  
+  <!-- Bottom Section - PRO -->
+  <rect x="50" y="108" width="100" height="42" rx="8" fill="#333333"/>
+  <text x="100" y="137" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="900" fill="#FFFFFF" text-anchor="middle">PRO</text>
+</svg>
