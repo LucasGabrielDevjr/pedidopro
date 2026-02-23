@@ -1,13 +1,13 @@
 <?php
 // CONFIGURAÇÕES DO BANCO DE DADOS
-$servidor = '127.0.0.1:3307'; // PORTA 3307
-$usuario  = 'erp_user';
-$senha    = '123456';
-$banco    = 'cardapio';
+$servidor = ''; //  
+$usuario  = ' ';
+$senha    = ' ';
+$banco    = ' ';
 
 // CONFIGURAÇÕES DO SISTEMA
-$nomesite  = 'Pedido Pro';
-$urlmaster = 'http://localhost/cardapio';
+$nomesite  = ' ';
+$urlmaster = '';
 
 date_default_timezone_set('America/Sao_Paulo');
 
